@@ -1,0 +1,19 @@
+[toolchain]
+anchor_version = "1.1.2"
+
+[features]
+resolution = true
+skip-lint = false
+
+[programs.localnet]
+liquidity_vault = "BcLsoNotWG4fGDxi9p2tPFYT7evB1FZVKjCWpTfyaBbQ"
+
+[programs.devnet]
+liquidity_vault = "BcLsoNotWG4fGDxi9p2tPFYT7evB1FZVKjCWpTfyaBbQ"
+
+[provider]
+cluster = "localnet"
+wallet = "~/.config/solana/id.json"
+
+[scripts]
+test = "npx mocha --import=tsx -t 1000000 tests/**/*.ts"
